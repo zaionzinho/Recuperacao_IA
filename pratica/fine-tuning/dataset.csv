@@ -1,0 +1,71 @@
+texto,rotulo
+Quanto tempo demora para o meu pedido chegar?,entrega
+Como faço para rastrear meu pedido?,entrega
+"Meu pedido está atrasado, o que devo fazer?",entrega
+Qual o valor do frete para o Nordeste?,entrega
+Vocês entregam em todo o Brasil?,entrega
+Posso alterar o endereço de entrega depois de comprar?,entrega
+O frete é grátis em quais compras?,entrega
+"O entregador não encontrou ninguém em casa, e agora?",entrega
+Onde vejo o código de rastreamento?,entrega
+Existe entrega expressa no mesmo dia?,entrega
+Recebi o aviso de entrega mas não chegou nada.,entrega
+Qual o prazo de entrega para o CEP 53000-000?,entrega
+O pedido consta como entregue mas eu não recebi.,entrega
+Quantas tentativas de entrega a transportadora faz?,entrega
+Quais formas de pagamento vocês aceitam?,pagamento
+Posso parcelar a compra no cartão de crédito?,pagamento
+Meu pagamento por Pix não foi confirmado.,pagamento
+Como gerar a segunda via do boleto?,pagamento
+Quanto tempo o boleto leva para compensar?,pagamento
+"Meu cartão foi recusado, o que pode ser?",pagamento
+Fui cobrado duas vezes pelo mesmo pedido.,pagamento
+Vocês aceitam vale-alimentação?,pagamento
+Há desconto para pagamento via Pix?,pagamento
+Posso pagar com dois cartões diferentes?,pagamento
+Quando o valor estornado volta para a minha fatura?,pagamento
+Existe juros no parcelamento em 12 vezes?,pagamento
+A nota fiscal chega por e-mail depois do pagamento?,pagamento
+"O código Pix expirou, como gero outro?",pagamento
+Como solicito a troca de um produto?,troca_devolucao
+Qual o prazo para devolver uma compra?,troca_devolucao
+"Recebi o produto com defeito, o que faço?",troca_devolucao
+"Comprei o tamanho errado, posso trocar?",troca_devolucao
+Quero desistir da compra e receber meu dinheiro de volta.,troca_devolucao
+Quem paga o frete da devolução?,troca_devolucao
+Posso devolver um produto já usado?,troca_devolucao
+Como funciona o direito de arrependimento?,troca_devolucao
+Recebi um item diferente do que pedi.,troca_devolucao
+Em quanto tempo recebo o reembolso após a devolução?,troca_devolucao
+Preciso da embalagem original para trocar?,troca_devolucao
+Posso trocar por um produto de valor maior?,troca_devolucao
+O produto chegou danificado na caixa.,troca_devolucao
+Como imprimo a etiqueta de devolução?,troca_devolucao
+Como crio uma conta na loja?,conta_cadastro
+"Esqueci minha senha, como recupero?",conta_cadastro
+Quero alterar meu e-mail cadastrado.,conta_cadastro
+Como excluo minha conta e meus dados?,conta_cadastro
+Não recebo o e-mail de confirmação do cadastro.,conta_cadastro
+Posso salvar mais de um endereço na conta?,conta_cadastro
+Como ativar a verificação em duas etapas?,conta_cadastro
+Onde vejo o histórico dos meus pedidos?,conta_cadastro
+"Meu CPF foi cadastrado errado, como corrijo?",conta_cadastro
+Como paro de receber e-mails promocionais?,conta_cadastro
+Não consigo fazer login no aplicativo.,conta_cadastro
+Posso comprar sem criar um cadastro?,conta_cadastro
+Como atualizo meu telefone de contato?,conta_cadastro
+"Minha conta foi bloqueada, o que fazer?",conta_cadastro
+Como aplico um cupom de desconto?,promocoes_cupons
+"O cupom diz que é inválido, por quê?",promocoes_cupons
+Quando começa a Black Friday da loja?,promocoes_cupons
+Posso acumular dois cupons na mesma compra?,promocoes_cupons
+Como funciona o programa de cashback?,promocoes_cupons
+Vocês cobrem o preço de um concorrente?,promocoes_cupons
+Como recebo o cupom de primeira compra?,promocoes_cupons
+O desconto não apareceu no carrinho.,promocoes_cupons
+Qual a validade do cupom que recebi?,promocoes_cupons
+Quantos pontos preciso para trocar por desconto no clube?,promocoes_cupons
+"Se o preço baixar depois da compra, tenho reembolso da diferença?",promocoes_cupons
+Como participo do clube de pontos?,promocoes_cupons
+Os cupons valem para produtos em oferta?,promocoes_cupons
+Onde encontro as ofertas do dia?,promocoes_cupons

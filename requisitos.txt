@@ -1,0 +1,8 @@
+sentence-transformers
+faiss-cpu
+transformers
+torch
+accelerate
+scikit-learn
+pandas
+matplotlib

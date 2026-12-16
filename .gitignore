@@ -1,0 +1,4 @@
+pratica/fine-tuning/modelo_intencao/
+pratica/fine-tuning/saida_treino/
+__pycache__/
+.env
