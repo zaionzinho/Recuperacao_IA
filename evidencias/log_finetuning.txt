@@ -1,0 +1,77 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Treino: 45 | Validação: 11 | Teste: 14 | Classes: ['conta_cadastro', 'entrega', 'pagamento', 'promocoes_cupons', 'troca_devolucao']
+Hiperparâmetros: {'num_train_epochs': 6, 'per_device_train_batch_size': 8, 'learning_rate': 3e-05, 'weight_decay': 0.01} | otimizador: adamw_torch | modelo: neuralmind/bert-base-portuguese-cased
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 24351.34it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: neuralmind/bert-base-portuguese-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  0%|          | 0/36 [00:00<?, ?it/s]  3%|▎         | 1/36 [00:01<00:49,  1.41s/it]  6%|▌         | 2/36 [00:01<00:24,  1.38it/s]  8%|▊         | 3/36 [00:01<00:15,  2.14it/s] 11%|█         | 4/36 [00:02<00:11,  2.78it/s] 14%|█▍        | 5/36 [00:02<00:11,  2.79it/s]                                               14%|█▍        | 5/36 [00:02<00:11,  2.79it/s] 17%|█▋        | 6/36 [00:02<00:11,  2.65it/s]{'loss': '1.633', 'grad_norm': '4.691', 'learning_rate': '2.667e-05', 'epoch': '0.8333'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                              
+                                     [A 17%|█▋        | 6/36 [00:03<00:11,  2.65it/s]
+100%|██████████| 2/2 [00:00<00:00, 18.26it/s][A
+                                             [A 19%|█▉        | 7/36 [00:03<00:11,  2.52it/s] 22%|██▏       | 8/36 [00:03<00:08,  3.13it/s] 25%|██▌       | 9/36 [00:03<00:07,  3.47it/s] 28%|██▊       | 10/36 [00:03<00:07,  3.51it/s]                                                28%|██▊       | 10/36 [00:03<00:07,  3.51it/s] 31%|███       | 11/36 [00:04<00:06,  4.07it/s] 33%|███▎      | 12/36 [00:04<00:04,  4.92it/s]{'eval_loss': '1.575', 'eval_accuracy': '0.1818', 'eval_f1_macro': '0.06154', 'eval_runtime': '0.2207', 'eval_samples_per_second': '49.83', 'eval_steps_per_second': '9.06', 'epoch': '1'}
+{'loss': '1.544', 'grad_norm': '3.555', 'learning_rate': '2.25e-05', 'epoch': '1.667'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                               
+                                     [A 33%|███▎      | 12/36 [00:04<00:04,  4.92it/s]
+100%|██████████| 2/2 [00:00<00:00, 130.07it/s][A
+                                              [A 36%|███▌      | 13/36 [00:04<00:04,  5.72it/s] 42%|████▏     | 15/36 [00:04<00:02,  7.71it/s]                                                42%|████▏     | 15/36 [00:04<00:02,  7.71it/s] 47%|████▋     | 17/36 [00:04<00:02,  9.11it/s]{'eval_loss': '1.502', 'eval_accuracy': '0.5455', 'eval_f1_macro': '0.4667', 'eval_runtime': '0.0614', 'eval_samples_per_second': '179', 'eval_steps_per_second': '32.55', 'epoch': '2'}
+{'loss': '1.423', 'grad_norm': '6.333', 'learning_rate': '1.833e-05', 'epoch': '2.5'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                               
+                                     [A 50%|█████     | 18/36 [00:04<00:01,  9.11it/s]
+100%|██████████| 2/2 [00:00<00:00, 96.82it/s][A
+                                             [A 53%|█████▎    | 19/36 [00:04<00:01,  9.57it/s]                                                56%|█████▌    | 20/36 [00:04<00:01,  9.57it/s] 58%|█████▊    | 21/36 [00:04<00:01, 10.66it/s] 64%|██████▍   | 23/36 [00:05<00:01, 11.47it/s]{'eval_loss': '1.452', 'eval_accuracy': '0.6364', 'eval_f1_macro': '0.6333', 'eval_runtime': '0.0793', 'eval_samples_per_second': '138.6', 'eval_steps_per_second': '25.21', 'epoch': '3'}
+{'loss': '1.277', 'grad_norm': '5.368', 'learning_rate': '1.417e-05', 'epoch': '3.333'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                               
+                                     [A 67%|██████▋   | 24/36 [00:05<00:01, 11.47it/s]
+100%|██████████| 2/2 [00:00<00:00, 141.57it/s][A
+                                              [A 69%|██████▉   | 25/36 [00:05<00:00, 11.44it/s]                                                69%|██████▉   | 25/36 [00:05<00:00, 11.44it/s] 75%|███████▌  | 27/36 [00:05<00:00, 12.00it/s] 81%|████████  | 29/36 [00:05<00:00, 12.18it/s]                                                83%|████████▎ | 30/36 [00:05<00:00, 12.18it/s]{'eval_loss': '1.381', 'eval_accuracy': '0.6364', 'eval_f1_macro': '0.6333', 'eval_runtime': '0.0602', 'eval_samples_per_second': '182.8', 'eval_steps_per_second': '33.23', 'epoch': '4'}
+{'loss': '1.202', 'grad_norm': '5.394', 'learning_rate': '1e-05', 'epoch': '4.167'}
+{'loss': '1.12', 'grad_norm': '6.905', 'learning_rate': '5.833e-06', 'epoch': '5'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                               
+                                     [A 83%|████████▎ | 30/36 [00:05<00:00, 12.18it/s]
+100%|██████████| 2/2 [00:00<00:00, 143.84it/s][A
+                                              [A 86%|████████▌ | 31/36 [00:05<00:00, 12.00it/s] 92%|█████████▏| 33/36 [00:05<00:00, 12.44it/s] 97%|█████████▋| 35/36 [00:05<00:00, 12.69it/s]                                                97%|█████████▋| 35/36 [00:06<00:00, 12.69it/s]{'eval_loss': '1.33', 'eval_accuracy': '0.7273', 'eval_f1_macro': '0.72', 'eval_runtime': '0.0262', 'eval_samples_per_second': '420.4', 'eval_steps_per_second': '76.43', 'epoch': '5'}
+{'loss': '1.07', 'grad_norm': '5.237', 'learning_rate': '1.667e-06', 'epoch': '5.833'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                               
+                                     [A100%|██████████| 36/36 [00:06<00:00, 12.69it/s]
+100%|██████████| 2/2 [00:00<00:00, 143.75it/s][A
+                                              [A                                               100%|██████████| 36/36 [00:06<00:00, 12.69it/s]100%|██████████| 36/36 [00:06<00:00,  5.88it/s]
+{'eval_loss': '1.311', 'eval_accuracy': '0.7273', 'eval_f1_macro': '0.72', 'eval_runtime': '0.0609', 'eval_samples_per_second': '180.6', 'eval_steps_per_second': '32.83', 'epoch': '6'}
+{'train_runtime': '6.127', 'train_samples_per_second': '44.07', 'train_steps_per_second': '5.876', 'train_loss': '1.316', 'epoch': '6'}
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 155.50it/s]
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 117.77it/s]
+
+=== RESULTADOS ===
+VALIDAÇÃO - Baseline TF-IDF+LR     acurácia=0.455  F1-macro=0.433
+VALIDAÇÃO - Fine-tuning            acurácia=0.727  F1-macro=0.720
+TESTE - Baseline TF-IDF+LR         acurácia=0.500  F1-macro=0.467
+TESTE - Fine-tuning                acurácia=0.786  F1-macro=0.803
+
+Erros do fine-tuning no teste: 3 (ver erros_finetuning.csv)
+                                     texto          rotulo         previsto
+    O código Pix expirou, como gero outro?       pagamento   conta_cadastro
+Como funciona o direito de arrependimento? troca_devolucao promocoes_cupons
+   Onde vejo o histórico dos meus pedidos?  conta_cadastro promocoes_cupons
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.26s/it]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.26s/it]
+
+Modelo salvo em modelo_intencao/

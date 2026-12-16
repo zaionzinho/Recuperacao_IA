@@ -1,0 +1,41 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4960.69it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  11%|█         | 37/338 [00:00<00:00, 364.02it/s]Loading weights:  22%|██▏       | 74/338 [00:00<00:00, 361.84it/s]Loading weights:  33%|███▎      | 113/338 [00:00<00:00, 368.32it/s]Loading weights:  44%|████▍     | 150/338 [00:01<00:02, 78.13it/s] Loading weights:  51%|█████▏    | 174/338 [00:02<00:02, 56.29it/s]Loading weights:  57%|█████▋    | 191/338 [00:02<00:02, 52.72it/s]Loading weights:  60%|██████    | 204/338 [00:02<00:02, 49.54it/s]Loading weights:  63%|██████▎   | 214/338 [00:03<00:02, 43.85it/s]Loading weights:  66%|██████▌   | 222/338 [00:03<00:03, 38.44it/s]Loading weights:  68%|██████▊   | 231/338 [00:03<00:02, 40.96it/s]Loading weights:  70%|███████   | 237/338 [00:03<00:02, 37.32it/s]Loading weights:  72%|███████▏  | 243/338 [00:04<00:02, 38.77it/s]Loading weights:  73%|███████▎  | 248/338 [00:04<00:02, 34.07it/s]Loading weights:  75%|███████▌  | 255/338 [00:04<00:02, 37.17it/s]Loading weights:  77%|███████▋  | 260/338 [00:04<00:02, 35.81it/s]Loading weights:  86%|████████▌ | 291/338 [00:04<00:00, 85.39it/s]Loading weights:  99%|█████████▉| 334/338 [00:04<00:00, 156.18it/s]Loading weights: 100%|██████████| 338/338 [00:04<00:00, 70.36it/s] 
+[OK] Em quantos dias posso desistir de uma compra feita pela internet?
+  Resposta: De acordo com os dados fornecidos:
+
+- Para desistir de uma compra feita pela internet em até 7 dias corridos após o recebimento do produto, sem precisar justificar, o cliente tem o direito de arrependimento conforme o Código de Defesa do Consumidor.
+  
+Portanto, você pode desistir da compra em até 7 dias corridos após receber seu produto.
+  Fontes: ['promocoes_cupons.md', 'trocas_devolucoes.md']
+
+[OK] Qual o prazo de validade do código Pix?
+  Resposta: O código Pix expira em 30 minutos.
+  Fontes: ['entrega.md', 'pagamento.md']
+
+[OK] A partir de que valor o frete é grátis no Sudeste?
+  Resposta: Frete grátis no Sudeste começa a valer a partir de R$ 299,00.
+  Fontes: ['entrega.md', 'promocoes_cupons.md', 'trocas_devolucoes.md']
+
+[OK] Como funciona o cashback da loja?
+  Resposta: O cashback da LojaMais dá 3% do valor das compras como saldo na carteira, liberado 15 dias após a entrega.
+  Fontes: ['pagamento.md', 'promocoes_cupons.md', 'trocas_devolucoes.md']
+
+[OK] Esqueci minha senha, quanto tempo vale o link de recuperação?
+  Resposta: O link de recuperação de senha no site da LojaMais tem validade de 1 hora. Após essa duração, o sistema exige que o usuário tente novamente para recuperar a senha.
+  Fontes: ['conta_cadastro.md', 'promocoes_cupons.md']
+
+[X ] Posso parcelar em 12 vezes sem juros?
+  Resposta: Não encontrei informações sobre parcelamento sem juros na Loja Mais.
+  Fontes: ['pagamento.md', 'promocoes_cupons.md', 'trocas_devolucoes.md']
+
+[OK] Quantas tentativas de entrega a transportadora faz?
+  Resposta: De acordo com os dados fornecidos, a transportadora faz até 3 tentativas de entrega antes de devolver o pacote à loja se o pedido estiver atrasado.
+  Fontes: ['entrega.md', 'trocas_devolucoes.md']
+
+[OK] Quantos endereços posso salvar na minha conta?
+  Resposta: No My Account, você pode salvar até 5 endereços. [My Account]
+  Fontes: ['conta_cadastro.md']
+
+Acerto da fonte no top-1: 88% (7/8)

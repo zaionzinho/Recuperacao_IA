@@ -1,0 +1,48 @@
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 15338.87it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  38%|███▊      | 76/199 [00:00<00:00, 746.39it/s]Loading weights:  76%|███████▌  | 151/199 [00:00<00:00, 747.94it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 771.04it/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<09:35,  1.71s/it]Loading weights:   1%|          | 3/338 [00:01<02:42,  2.07it/s]Loading weights:   1%|▏         | 5/338 [00:02<01:36,  3.44it/s]Loading weights:   4%|▍         | 15/338 [00:02<00:24, 13.44it/s]Loading weights:   6%|▌         | 19/338 [00:02<00:21, 14.59it/s]Loading weights:  12%|█▏        | 39/338 [00:02<00:08, 35.45it/s]Loading weights:  13%|█▎        | 45/338 [00:02<00:09, 32.28it/s]Loading weights:  15%|█▌        | 51/338 [00:02<00:08, 34.89it/s]Loading weights:  17%|█▋        | 56/338 [00:03<00:09, 31.31it/s]Loading weights:  19%|█▉        | 64/338 [00:03<00:08, 31.31it/s]Loading weights:  22%|██▏       | 75/338 [00:03<00:06, 40.86it/s]Loading weights:  24%|██▎       | 80/338 [00:03<00:07, 36.14it/s]Loading weights:  26%|██▌       | 87/338 [00:03<00:06, 40.13it/s]Loading weights:  27%|██▋       | 92/338 [00:04<00:07, 33.80it/s]Loading weights:  29%|██▉       | 99/338 [00:04<00:06, 37.49it/s]Loading weights:  31%|███       | 104/338 [00:04<00:07, 32.99it/s]Loading weights:  33%|███▎      | 111/338 [00:04<00:06, 36.74it/s]Loading weights:  34%|███▍      | 115/338 [00:04<00:07, 30.29it/s]Loading weights:  36%|███▋      | 123/338 [00:05<00:05, 35.93it/s]Loading weights:  38%|███▊      | 127/338 [00:05<00:07, 29.98it/s]Loading weights:  40%|███▉      | 135/338 [00:05<00:06, 31.60it/s]Loading weights:  51%|█████     | 172/338 [00:05<00:01, 89.43it/s]Loading weights:  62%|██████▏   | 208/338 [00:05<00:00, 141.85it/s]Loading weights:  72%|███████▏  | 243/338 [00:05<00:00, 183.73it/s]Loading weights:  80%|███████▉  | 269/338 [00:05<00:00, 182.89it/s]Loading weights:  86%|████████▌ | 291/338 [00:06<00:00, 97.26it/s] Loading weights:  91%|█████████ | 308/338 [00:07<00:00, 63.34it/s]Loading weights:  95%|█████████▍| 321/338 [00:07<00:00, 53.01it/s]Loading weights:  98%|█████████▊| 331/338 [00:07<00:00, 46.65it/s]Loading weights: 100%|██████████| 338/338 [00:07<00:00, 43.23it/s]
+
+Pergunta : Meu pedido não chegou e já passou do prazo.
+Intenção : entrega (confiança 0.258)
+Resposta : Seu pedido não chegou e já passou do prazo, você deve abrir um chamado com o número do pedido para entrar em contato com a LojaMais.
+Fontes   : ['entrega.md']
+
+Pergunta : Posso pagar com dois cartões?
+Intenção : pagamento (confiança 0.41)
+Resposta : Sim, você pode parcelar o pagamento em até 2 cartões.
+Fontes   : ['pagamento.md']
+
+Pergunta : Recebi o produto quebrado, quero devolver.
+Intenção : troca_devolucao (confiança 0.365)
+Resposta : Seu produto foi comprado como usado, então você pode solicitar um reembolso. Para isso, siga os passos abaixo:
+
+1. Entre em seu perfil na LojaMais.
+2. Vá para "Meus Pedidos".
+3. Clique em "Solicitar troca ou devolução".
+4. Escolha "Reembolso" e selecione "Produto danificado".
+
+A LojaMais pagará o frete da devolução. Você receberá o reembolso em até 10 dias úteis.
+Fontes   : ['trocas_devolucoes.md']
+
+Pergunta : O cupom não funcionou no carrinho.
+Intenção : promocoes_cupons (confiança 0.401)
+Resposta : Seu cupom não está sendo processado porque você precisa inseri-lo no campo "Cupom de desconto" antes de finalizar sua compra.
+Fontes   : ['promocoes_cupons.md']
+
+Pergunta : Esqueci minha senha.
+Intenção : conta_cadastro (confiança 0.411)
+Resposta : Para recuperar sua senha, siga os passos abaixo:
+
+1. Visite a página de login.
+2. Clique em "Esqueci minha senha".
+3. Verifique seu e-mail para encontrar o link de recuperação.
+4. Use o código enviado para resetar sua senha.
+
+Se você ainda não receberu o email, tente novamente mais tarde ou entrar em contato com o atendimento.
+Fontes   : ['conta_cadastro.md']
+
+--- Modo interativo (Enter vazio para sair) ---
+
+Sua pergunta: 
