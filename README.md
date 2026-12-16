@@ -13,7 +13,7 @@ pratica/solucao/      Atividade C - Mini solução (app.py, base_conhecimento/)
 
 ## Como executar (Google Colab com GPU recomendado: Ambiente de execução > Alterar tipo > GPU)
 ```bash
-git clone <URL_DO_REPOSITORIO> && cd <PASTA_DO_REPOSITORIO>
+git clone <(https://github.com/zaionzinho/Recuperacao_IA.git)> && cd <PASTA_DO_REPOSITORIO>
 pip install -r requisitos.txt
 
 # Atividade A - RAG (8 perguntas de teste; use --sem-llm para resposta extrativa sem LLM)
